@@ -90,7 +90,7 @@ public class teskasir {
                 System.out.println("                              ");
                 System.out.println("       PROGRAM SELESAI       ");
                 System.out.println("          \\(^_^)/             ");
-                System.out.println("                              ");
+                System.out.println("                `              ");
                 System.out.println("==============================");
                 break;
             default:
