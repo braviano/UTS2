@@ -75,6 +75,7 @@ public class teskasir {
                 System.out.println();
                 break;
             case 4:
+                cekDiskon();
                 System.out.println("==============================");
                 break;
             case 5:
